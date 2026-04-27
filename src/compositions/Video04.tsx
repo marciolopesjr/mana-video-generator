@@ -1,4 +1,4 @@
-import { AbsoluteFill, Video, staticFile, useCurrentFrame, useVideoConfig, interpolate, spring, Audio } from 'remotion';
+import { AbsoluteFill, Video, staticFile, useCurrentFrame, useVideoConfig, interpolate, spring } from 'remotion';
 import React from 'react';
 import { loadFont } from "@remotion/google-fonts/Outfit";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
@@ -9,7 +9,6 @@ const { fontFamily } = loadFont();
 
 const BLUE = "#003366";
 const YELLOW = "#FFD700";
-const GREEN_WHATS = "#25D366";
 const TRANSITION_DURATION = 15;
 
 export const Video04: React.FC = () => {
@@ -173,7 +172,6 @@ export const Video04: React.FC = () => {
 
 const SceneFinalCTA: React.FC = () => {
 	const frame = useCurrentFrame();
-	const { fps } = useVideoConfig();
 	
 	const pulse = interpolate(Math.sin(frame / 15), [-1, 1], [0.98, 1.02]);
 	const shine = interpolate(frame % 60, [0, 60], [-100, 200]);

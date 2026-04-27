@@ -1,4 +1,4 @@
-import { AbsoluteFill, Video, staticFile, useCurrentFrame, useVideoConfig, interpolate, spring, Audio } from 'remotion';
+import { AbsoluteFill, Video, staticFile, useVideoConfig, interpolate, spring, Audio, Sequence } from 'remotion';
 import React from 'react';
 import { loadFont } from "@remotion/google-fonts/Outfit";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
@@ -12,7 +12,6 @@ const YELLOW = "#FFD700";
 const TRANSITION_DURATION = 15;
 
 export const Video03: React.FC = () => {
-	const frame = useCurrentFrame();
 	const { fps } = useVideoConfig();
 
 	return (

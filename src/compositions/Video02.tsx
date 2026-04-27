@@ -1,4 +1,4 @@
-import { AbsoluteFill, Video, staticFile, useCurrentFrame, useVideoConfig, interpolate, spring, Audio } from 'remotion';
+import { AbsoluteFill, Video, staticFile, useCurrentFrame, useVideoConfig, interpolate, spring, Audio, Sequence } from 'remotion';
 import React from 'react';
 import { loadFont } from "@remotion/google-fonts/Outfit";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";

@@ -1,7 +1,6 @@
 import React from 'react';
 import { AbsoluteFill, useCurrentFrame, interpolate, spring, useVideoConfig } from 'remotion';
 
-const BLUE = "#003366";
 const YELLOW = "#FFD700";
 
 export const RoiChart: React.FC = () => {

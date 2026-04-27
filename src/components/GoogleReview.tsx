@@ -26,7 +26,7 @@ const REVIEWS = [
 
 export const GoogleReviewsScroll: React.FC = () => {
 	const frame = useCurrentFrame();
-	const { fps, height } = useVideoConfig();
+	const { fps } = useVideoConfig();
 
 	// Slow continuous scroll - increased distance because cards are huge
 	const scroll = interpolate(frame, [0, fps * 20], [0, -3000]);
