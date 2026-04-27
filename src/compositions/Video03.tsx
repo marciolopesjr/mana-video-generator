@@ -59,12 +59,17 @@ export const Video03: React.FC = () => {
 				</TransitionSeries.Sequence>
 			</TransitionSeries>
 
-			{/* AUDIO: Ducked bed music */}
-			<Audio 
-				src={staticFile('videos/24h.mp4')} 
-				volume={(f) => interpolate(f, [fps * 2, fps * 3], [1, 0.1], { extrapolateRight: 'clamp' })}
-				muted={false}
-			/>
+			{/* AUDIO: Simplified audio logic to avoid FFmpeg filter limits */}
+			<Sequence durationInFrames={Math.floor(fps * 2.5)}>
+				<Audio src={staticFile('videos/24h.mp4')} />
+			</Sequence>
+			<Sequence from={Math.floor(fps * 2.5)}>
+				<Audio 
+					src={staticFile('videos/24h.mp4')} 
+					startFrom={Math.floor(fps * 2.5)} 
+					volume={0.1} 
+				/>
+			</Sequence>
 		</AbsoluteFill>
 	);
 };
